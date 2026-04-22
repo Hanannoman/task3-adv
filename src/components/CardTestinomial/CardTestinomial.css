@@ -1,0 +1,104 @@
+
+.Container 
+{
+width: 100%;
+max-width: 1592px;
+margin: 0 auto; 
+}
+
+.Items-Container 
+{
+display: flex;
+align-items: center;
+justify-content: center;
+gap:50px;
+}
+
+.Card 
+{
+background: #FFFFFF;
+border: 2px solid #1E1E1E;
+border-radius: 12px;
+padding: 50px;
+box-shadow: 6px 6px 0px #1E1E1E;
+flex: 1;
+max-width: 425px;
+height: fit-content;
+display: flex;
+flex-direction: column;
+align-items: center;
+text-align: center;
+flex-grow: 1;
+}
+
+.ButtonTestmonial
+{
+width: 58px;
+height: 58px;
+border: 2px solid #1E1E1E;
+border-radius: 8px;
+background: white;
+cursor: pointer;
+display: flex;
+justify-content: center;
+align-items: center;
+padding: 14px;
+}
+
+.logoTitle 
+{
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 12px;
+}
+
+.User-Logo
+{ 
+width: 80px; height: 80px; 
+}
+.Stars-Rating 
+{
+padding-bottom: 30px;
+padding-top: 30px;
+}
+
+
+@media screen and (min-width:390px)  and (max-width:1439px) 
+{
+
+.Items-Container 
+{
+flex-direction: column;
+gap: 20px;
+}
+
+.Card 
+{
+display: none; 
+width: 90%;
+max-width: none;
+}
+
+.Card.active
+{
+display: flex;
+}
+
+.ButtonTestmonial
+{
+order: 2; 
+}
+.Card 
+{
+order: 1; 
+}
+
+.Items-Container
+{
+display: flex;
+flex-wrap: wrap;
+flex-direction: row; 
+justify-content: center;
+}
+}

@@ -1,0 +1,299 @@
+
+.timeline-container 
+{
+position: relative;
+max-width: 1296px;
+padding-left: 100px;
+gap: 100px;
+display: flex;
+flex-direction: column;
+}
+.section-card-history
+{
+padding: 150px;
+max-width: 1596px;
+width: 100%;
+box-shadow: 6px 6px 0 2px #262626;
+background-color: #FFFFFF;
+border-radius: 12px;
+border: 2px solid #262626 ;
+margin-top: 100px;
+}
+
+.timeline-container::before 
+{
+content: '';
+position: absolute;
+left: 30px;
+top:75px;
+bottom: 65px;
+width:12px;
+height:auto;
+background: linear-gradient(
+to right,
+#FFBE99 20%, #FFBE99 35%,
+#262626 25%, #262626 50%,
+#FFBE99 65%, #FFBE99 100%
+  );
+z-index: 1;
+}
+
+.timeline-item 
+{
+position: relative;
+display: flex;
+align-items: center;
+ 
+}
+
+.timeline-item::before 
+{
+content: '';
+position: absolute;
+left: -66px; 
+width:55px;
+height: 12px;
+background: linear-gradient(
+  to bottom,
+#FFBE99 20%, #FFBE99 35%,
+#262626 20%, #262626 50%,
+#FFBE99 65%, #FFBE99 100%
+  );
+ 
+top: 50%;
+transform: translateY(-50%);
+z-index: 1;
+}
+
+
+.timeline-item::after 
+{
+content: '';
+position: absolute;
+left: -75px; 
+top: 50%;
+transform: translateY(-50%);
+width: 20px;
+height: 20px;
+background-color: #FFFFFF;
+border: 2px solid #262626;
+border-radius: 50%;
+z-index: 5;
+}
+
+
+.year-card::before 
+{
+content: '';
+position: absolute;
+left: -10px; 
+top: 50%;
+transform: translateY(-50%);
+width: 20px;
+height: 20px;
+background-color: #FFFFFF;
+border: 2px solid #262626;
+border-radius: 50%;
+z-index: 5;
+}
+
+
+.year-card 
+{
+position: relative;
+background: #FFFFFF;
+border: 2px solid #262626;
+border-radius: 12px;
+padding: 30px 50px;
+display: flex;
+align-items: center;
+justify-content: center;
+box-shadow: 6px 6px 0px 2px #1A1A1A;
+z-index: 2;
+gap: 20px;
+
+}
+.year-card img
+{
+max-width: 87.30999755859375px;
+max-height: 87.30999755859375px ;
+
+}
+
+.content
+{
+max-width: 797.6900024414062px;
+width: 100%;
+display: flex;
+flex-direction: column;
+gap: 20px;
+padding-left: 50px;
+}
+.content h3
+{
+font-family: 'Raleway';
+font-size: 28px;
+font-weight: 700;
+line-height: 130%;
+}
+.content p
+{
+font-family: 'Outfit';
+font-size: 20px;
+font-weight: 500;
+line-height: 150%; 
+}
+
+.year-text 
+{
+font-size: 68px;
+font-family: 'Raleway';
+font-weight: 700;
+ line-height: 130%
+}
+
+
+@media screen and (max-width:1440px) 
+{
+ .timeline-container 
+ {
+  padding-left: 90px;
+  gap: 80px;
+ }   
+ .section-card-history
+ {
+ 
+  padding: 100px;
+  box-shadow: 4px 4px 0 1px #262626;
+  margin-top: 80px;
+ }
+ .timeline-container::before 
+ {
+    top:65px;
+  bottom: 55px;
+  width: 8px;
+  left: 20px;
+ }
+ .timeline-item::before 
+ {
+  left: -68px; 
+
+
+height: 8px;
+ }
+ .timeline-item::after
+ {
+  left: -80px; 
+ }
+ .year-card::before
+ {
+  left: -15px; 
+ }
+ .year-card
+ {
+  padding: 24px 34px;
+  box-shadow:4px 4px 0px 1px #1A1A1A;
+ }
+ .content
+ {
+  gap: 16px;
+  padding-left: 40px;
+
+ }
+ .content h3
+ {
+  font-size: 24px;
+ }
+ .content p 
+ {
+  font-size: 16px;
+ }
+ .year-text
+ {
+   font-size: 48px;
+ }
+ .year-card img
+ {
+  max-width: 60px;
+  max-width: 60px;
+ }
+}
+
+@media screen and (max-width:390px) 
+{
+ .timeline-container 
+ {
+  left:-55px;
+  gap: 50px;
+ }   
+ .section-card-history
+ {
+  padding: 50px 20px 50px 10px;
+  box-shadow: 4px 4px 0 1px #262626;
+  margin-top: 50px;
+ }
+ .timeline-container::before 
+ {
+  left: 55px;
+  width: 10px;
+   top:75px;
+  bottom:350px;
+ }
+ .timeline-item::before 
+ {
+  left: -40px;
+    width: 35px;
+    height: 12px;
+    top: 60px;
+    transform: none;
+
+}
+
+  .timeline-item {
+    flex-direction: column;
+    align-items: flex-start; 
+    gap: 20px;
+  }
+ .timeline-item::after
+ {   left: -45px;
+     top: 67.5px;                                                
+ 
+ }
+ .year-card::before
+ {
+  left: -10px; 
+
+ }
+ .year-card
+ {
+  padding: 20px 24px;
+  box-shadow:4px 4px 0px 1px #1A1A1A;
+  gap: 20px;
+ }
+ .content
+ {
+  gap: 16px;
+  padding-left: 40px;
+
+ }
+ .content h3
+ {
+  font-size: 22px;
+ }
+ .content p 
+ {
+  font-size: 16px;
+ }
+ .year-text
+ {
+   font-size: 38px;
+ }
+  .year-card img
+ {
+  max-width: 50px;
+  max-width: 50px;
+ }
+}
+
+
+ 

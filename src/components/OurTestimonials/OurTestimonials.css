@@ -1,0 +1,20 @@
+.testimonialsSection{
+max-width: 1592px;
+width: 100%;
+margin: 0 auto;
+padding:0px 166px 200px 162px;
+display: flex;
+flex-direction: column;
+align-items: center;
+gap:100px;
+text-align: center;
+
+}
+@media screen and (min-width:1440px) and (max-width:1919px)  
+{
+
+  .testimonialsSection{
+      padding:0px 82px 150px 82px;
+         gap:80px;
+  }
+}

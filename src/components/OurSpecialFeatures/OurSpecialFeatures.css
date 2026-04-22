@@ -1,0 +1,21 @@
+.section-specialFeature
+{
+padding: 0 166px 200px 162px ;
+
+}
+@media screen and (max-width:1440px)
+ {
+    .section-specialFeature
+    {
+        padding: 0 81px 150px 81px ;
+    }
+    
+}
+@media screen and (max-width:390px)
+ {
+    .section-specialFeature
+    {
+        padding: 0 16px 80px 16px ;
+    }
+    
+}

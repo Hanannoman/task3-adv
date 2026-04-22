@@ -1,0 +1,112 @@
+.fscsection
+{
+display: flex;
+flex-direction: column;
+gap: 50px;
+max-width: 519px;
+}
+.imageFsc
+{
+max-width: 228.37px;
+}
+.paragraphFsc
+{
+font-weight: 500;
+font-family: 'Outfit';
+font-size: 20px;
+line-height: 150%;
+}
+.btnfooter
+{
+display: flex;
+flex-direction: column;
+gap: 24px;
+max-width: 519px; 
+}
+.imagetext
+{
+display: flex;
+gap: 10px;
+}
+
+.imagetext img
+{
+background-color:#FFF5F0;
+border: 2px solid #262626;
+padding: 8px;
+border-radius: 6px;
+}
+.imagetext  p
+{
+font-weight: 500;
+font-size: 20px;
+font-family: 'Outfit';
+line-height: 150%;
+}
+
+@media screen and (max-width:1440px) 
+{
+ .fscsection
+{
+gap: 40px;
+ }
+ .paragraphFsc
+ {
+font-size: 16px;
+ }
+ .btnfooter
+ {
+gap: 20px;
+ }
+ .imagetext
+ {
+gap: 8px;
+ } 
+ .imagetext img
+ {
+padding: 6px;
+border-radius: 4px;
+ }
+ .imagetext  p
+ {
+font-size: 16px;
+ }
+
+}
+
+@media screen and (max-width:390px){
+ .fscsection
+ {
+gap: 40px;
+ }
+  .imageFsc
+  {
+ width: 182.69px;
+  }
+  .paragraphFsc
+  {
+font-size: 16px;
+text-align: center;
+  }
+ .btnfooter
+ {
+gap: 20px;
+ }
+ .imagetext
+ {
+gap: 8px;
+ }
+
+ .imagetext img
+ {
+padding: 6px;
+border-radius: 4px;
+ }
+ 
+ .imagetext  p{
+ font-size: 16px;
+padding: 4px 0 4px 0;
+ }
+
+
+}

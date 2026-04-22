@@ -1,0 +1,197 @@
+
+.section-cards-two-image
+{
+max-width: 1596px;
+width: 100%;
+margin: 0 auto;
+display: grid;
+grid-template-columns: repeat(3,1fr);
+grid-auto-rows: auto;
+gap:50px;
+justify-content: center;
+padding-top: 100px;
+justify-items: center;
+}
+
+.card-two-image 
+{
+padding: 50px; 
+gap: 50px;
+position: relative;
+max-width: 498.66668701171875;
+width: 100%;
+border: 2px solid #262626;
+border-radius: 12px;
+background-color: #FFFFFF;
+box-shadow: 6px 6px 0 2px #1E1E1E;
+display: flex;
+flex-direction: column;
+align-items: center;
+text-align: center;
+}
+
+.shape 
+{
+max-width: 125px;
+max-height: 384px ;  
+position: absolute;
+top: 0;
+left: 50%;
+transform: translateX(-50%);
+z-index: 1;
+}
+.shape-2{
+ top: 150px;
+position: absolute; 
+left: 0;
+}
+.section-cards-two-image .card-two-image:nth-child(3n-1) .shape-2 {
+top: 260px; 
+}
+
+ 
+.shape img 
+{
+width: 100%;
+height: 100%;
+}
+
+.top-image 
+{
+position: relative; 
+z-index: 5;
+max-width:398.6666564941406;   
+}
+
+.title-paragraph h3
+{
+font-family: 'Raleway';
+font-size: 28px;
+font-weight: 700;
+line-height: 130%;
+text-align: center;
+}
+.title-paragraph p
+{
+font-family: 'Outfit';
+font-size: 20px;
+font-weight: 500;
+line-height: 150%;
+text-align: center;
+}
+
+
+
+@media screen and (min-width:1440px) and (max-width:1880px)
+{
+.section-cards-two-image
+{
+gap:40px;
+padding-top: 80px;
+}
+
+.card-two-image 
+{
+box-shadow: 4px 4px 0 1px #1E1E1E;
+border-radius: 10px;
+gap: 40px;
+padding: 40px;
+width: 100%;
+}
+
+.shape
+{
+max-width: 102px;
+max-height: 282px;
+}
+
+.top-image 
+{
+max-width: 320px;
+}
+
+.title-paragraph h3
+{
+font-size: 24px;
+}
+
+.title-paragraph p
+{
+font-size: 16px;
+}
+
+}
+
+@media screen and (max-width:390px) 
+{
+.section-cards-two-image
+{
+grid-template-columns: repeat(1,1fr);
+gap:40px 0;
+padding-top: 50px; 
+}
+
+.card-two-image
+{
+padding: 30px;
+gap: 30px;
+border-radius: 10px;
+}
+
+.title-paragraph h3
+{
+font-size: 22px;
+}
+
+.title-paragraph p
+{
+font-size: 16px;
+}
+
+.shape img
+{
+   max-height: 237px;
+}
+
+.top-image 
+{
+max-width: 298px;
+max-height: 191px;
+}
+
+}
+@media screen and (min-width:1441px) and (max-width:1880px)
+ {
+.section-cards-two-image
+{
+gap:40px;
+padding-top: 80px;
+}
+.card-two-image 
+{
+box-shadow: 4px 4px 0 1px #1E1E1E;
+border-radius: 10px;
+gap: 40px;
+padding: 40px;
+width: 100%;
+}
+.shape
+{
+max-width: 102px;
+max-height: 282px;
+}
+.top-image 
+{
+max-width: 320px;
+}
+.title-paragraph h3
+{
+font-size: 24px;
+}
+.title-paragraph p
+{
+font-size: 16px;
+}
+
+}
+

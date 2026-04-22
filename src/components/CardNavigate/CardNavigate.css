@@ -1,0 +1,149 @@
+ .card-navigate
+ {
+border: 2px solid #262626;
+border-radius: 12px;
+padding: 80px;
+gap: 80px;
+display: flex;
+flex-direction: column;
+background-color: #FFFFFF;
+max-width: 773px;
+}
+
+.card-navigate h3
+{
+font-size: 47px;
+font-family: 'Raleway';
+font-weight: 700;
+line-height: 130%;
+}
+
+.circle
+{
+width: 12px; 
+height: 12px;
+border: 2px solid #262626; 
+border-radius: 50%;
+background-color: white;
+flex-shrink: 0;
+z-index: 5; 
+}
+
+.cardDevid
+{
+display: flex; 
+align-items: center;
+justify-content: center;
+width: 100%;
+margin: 30px 0 45px;
+position: relative;
+}
+
+.dashed-line 
+{
+flex-grow: 1;
+display: grid;
+grid-template-columns: repeat(6, 1fr); 
+gap: 12px; 
+align-items: center;
+margin: 0 10px;
+}
+.dash-item 
+{
+height: 8px; 
+background-color: #FFBE99; 
+border-radius: 10px;
+position: relative;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+.dash-item::after
+ {
+content: "";
+position: absolute;
+width: 60%; 
+height: 2px;
+background-color: #262626;
+border-radius: 1px;
+}
+
+.card-navigate  p
+{
+font-size: 20px;
+font-family: 'Outfit';
+font-weight: 500;
+text-align: center;
+}
+
+.card-navigate  button
+{
+background-color: #FFDECC;
+border-radius: 10px;
+border: 2px solid #262626;
+padding-bottom: 18px;
+padding-top: 18px;
+}
+
+.navigateCardsSection
+{
+width: 100%;
+max-width: 1596px;
+margin: 0 auto;
+display: grid;
+grid-template-columns: repeat(2,1fr);
+grid-auto-rows: 1fr;
+gap:  50pX;
+justify-content: center;
+}
+
+@media screen and (min-width:1440px) and (max-width:1919px) 
+{
+.card-navigate
+{
+padding: 60px;
+gap: 60px;
+}
+
+.card-navigate h3
+{
+font-size: 34px;
+}
+.card-navigate  p
+{
+font-size: 16px;
+}
+.navigateCardsSection
+{
+gap: 40px;
+}
+
+}
+
+@media screen and (min-width:390px)  and (max-width:1439px) 
+{
+.card-navigate
+{
+padding: 40px;
+gap: 40px; 
+}
+.card-navigate h3
+{
+font-size: 34px;
+}
+.card-navigate  p
+{
+font-size: 16px;
+}
+  .navigateCardsSection 
+{
+display: flex;
+flex-direction: column;
+gap: 40px;
+}
+
+} 
+
+
+
+

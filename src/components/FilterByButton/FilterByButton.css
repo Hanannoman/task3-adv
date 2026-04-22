@@ -1,0 +1,191 @@
+.section-filter
+{
+ display: flex;
+flex-direction: column;
+padding-top:100px ;
+max-width: 1596px;
+width: 100%;
+}
+.button-filter
+{
+display: flex;
+gap: 15px;
+justify-content: center; 
+}
+
+.button-filter button
+{
+padding: 14px 20px;
+border: 2px solid #333333;
+border-radius: 8px;
+background-color: #FFFFFF;
+}
+
+.second-section-filter
+{
+position: relative;
+display: flex;
+flex-direction: column;  
+width: 100%;
+}
+.images-filter
+{
+display: flex;
+max-width: 1596px;
+justify-content: center;
+gap: 40px;
+width: 100%;
+transform: translateY(150px);
+}
+
+.images-filter img
+{
+max-width:344px;
+width: 100%;   
+}
+.bottom-sec
+{
+display: flex;
+flex-direction: column;
+max-width: 1596px;
+width: 100%;
+padding: 200px 50px 50px 50px;
+gap: 40px;
+border: 2px solid #262626;
+border-radius: 12px;
+box-shadow: 6px 6px 0 2px #1E1E1E;
+background-color: #FFFFFF;
+}
+
+.bottom-sec p
+{
+font-size: 22px;
+font-family: 'Outfit';
+font-weight: 500;
+line-height: 150%; 
+}
+
+.tit-btn
+{
+display: flex;
+justify-content: space-between;   
+}
+
+.tit-btn h3
+{
+font-size: 40px;
+font-family: 'Raleway';
+font-weight: 700;
+line-height: 130%;
+}
+.section-two
+{
+display: flex;
+flex-direction: column;
+    
+}
+.active-btn
+{
+ background-color: #FFEFE5 !important;
+}
+
+@media screen and (max-width:1440px) 
+{
+.section-filter
+{
+padding-top: 80px;
+}
+.button-filter
+{
+gap: 10px;
+}
+.button-filter button
+{
+padding: 10px 16px;
+border-radius: 6px;
+}
+.images-filter
+{
+transform: translateY(120px);
+}
+.images-filter img
+{
+max-width: 270px;
+}
+.bottom-sec
+{
+padding: 180px 40px 40px 40px;
+gap: 30px;
+box-shadow: 4px 4px 0 1px #1E1E1E;
+}
+.tit-btn h3
+{
+font-size: 34px;
+}
+.bottom-sec p
+{
+font-size: 20px;
+}
+ 
+}
+@media screen and (max-width:390px) 
+{
+.section-filter
+{
+gap: 80px;
+padding-top: 50px;
+} 
+.button-filter
+{
+display: flex;
+flex-wrap: wrap; 
+justify-content: center;
+gap: 10px; 
+}
+.button-filter button
+{
+padding: 10px 16px;
+border-radius: 6px;
+}
+
+.bottom-sec
+{
+padding: 120px 30px 30px 30px;
+gap: 20px;
+box-shadow: 4px 4px 0 1px #1E1E1E;    
+}
+
+.bottom-sec p
+{
+font-size: 18px;
+text-align: center;   
+}
+.tit-btn
+{
+flex-direction: column-reverse;
+justify-content: center;
+align-items: center;
+gap: 20px;
+padding-top:34px;   
+}
+
+.tit-btn h3
+{
+font-size: 28px;
+}
+
+.images-filter img
+{
+max-width:298px;
+max-height: 203px; 
+}
+
+}
+
+
+   
+  
+    
+  
+
+

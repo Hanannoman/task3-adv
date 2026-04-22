@@ -1,0 +1,159 @@
+
+.heroSection
+{
+display: flex;
+width: 100%;
+padding: 0 162px 200px 168px;
+max-width: 1590px;
+gap: 60px;
+}
+
+.heroImage
+{
+max-width: 765px;
+width: 100%;
+background-color: #FFBE99;
+border-radius: 12px;
+border: 2px solid black;
+flex: 1;
+display: flex;
+justify-content: center;
+}
+  
+.imagehero
+{
+  width: 100%;
+  position: relative;
+}
+.imageheroabstract
+{
+ position: absolute;
+ z-index: 2;
+top: 20%;
+max-width: 558.8px;
+}
+
+.heroTitles
+{
+max-width: 765px;
+ width: 100%;
+flex: 1;
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+}
+
+.subTitle
+{
+font-weight: 500;
+font-size: 22px;
+ font-family: 'Outfit';
+border-bottom: 2px solid black;
+width: fit-content;
+display: inline-block;
+ padding-bottom: 6px;
+ padding-top: 142.5px;
+
+}
+.heroTitles h1
+{
+font-family: 'Raleway';
+font-weight: 800;
+font-size: 54px;
+line-height: 130%;
+
+}
+.spanH1
+{
+color: #FF8D4D;
+ font-weight: 800;
+font-size: 54px;
+}
+.paragraphHero
+{
+
+font-weight: 500px;
+font-size: 20px;
+max-width: 700;
+font-family: 'Outfit';
+padding-bottom: 60px;
+padding-top: 30px;
+
+}
+
+@media screen and (min-width:1440px) and (max-width:1919px) {
+.heroSection{
+   padding: 0 80px 150px 80px;
+   gap: 50px;
+}
+.subTitle{
+   font-size: 18px;
+padding-top: 134.5px;
+
+}
+.heroTitles h1,.spanH1{
+   font-size: 40px;
+}
+.paragraphHero{
+padding-bottom: 50px;
+ padding-top: 20px;
+font-size:16px;
+
+}
+.imageheroabstract{
+ bottom: 5%;
+ max-width: 615px;
+
+}
+}
+
+@media screen and (min-width:390px)  and (max-width:1439px){
+   
+.heroSection {
+   flex-direction: column-reverse;
+   padding: 0px 16px 80px 16px; 
+   gap: 40px;
+   align-items: center;
+}
+
+.heroTitles {
+   max-width: 100%;
+   align-items: center;
+   text-align: center;
+}
+
+.subTitle {
+   padding-top: 40px;
+   font-size: 16px;
+}
+
+.heroTitles h1, .spanH1 
+{
+font-size: 30px;
+margin-top: 10px;
+}
+
+.paragraphHero {
+   font-size: 14px;
+padding-bottom: 30px;
+padding-top: 15px;
+max-width: 100%;
+}
+
+.heroImage {
+max-width: 100%;
+order: 1;
+}
+
+.imageheroabstract {
+max-width: 80%; 
+top: 18%;
+}
+
+.heroTitles .cardHeroContainer { 
+width: 100%;
+}
+
+   
+
+}

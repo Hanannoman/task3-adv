@@ -1,0 +1,227 @@
+.card-item
+{
+border: 2px solid #262626;
+border-radius: 12px;
+background-color: #FFFFFF;
+box-shadow: 6px 6px 0 2px #1E1E1E;
+}
+
+.isside
+{
+display: flex;
+gap: 60px;
+padding-top: 100px;
+}
+
+.horizontal
+{
+ display: flex;
+ flex-direction: column;
+ padding: 60px;
+ gap: 60px;
+ flex: 1;
+}
+
+.horizontal .titleandimage
+{
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+.horizontal .titleandimage h3
+{
+font-size:48px;
+}
+
+.horizontal .titleandimage img
+{   
+max-width: 80.85px;
+max-height: 80px;
+}
+
+.horizontal .titleandimage h3 ,.vertical .titleandimage h3 
+{
+font-weight: 700;
+font-family: 'Raleway';
+line-height: 130%;
+}
+
+.horizontal p , .vertical p
+{
+ font-family: 'Outfit';
+ line-height: 150%;
+ font-size: 20px;
+ letter-spacing: 0%;
+ font-weight: 500;
+}
+
+.istop
+{
+
+width: 100%;
+margin: 0 auto;
+display: grid;
+grid-template-columns: repeat(3,1fr);
+grid-auto-rows: auto;
+gap:85px 40px;
+justify-content: center;
+padding-top: 100px;
+}
+
+.vertical
+{
+display: flex;
+flex-direction: column;
+position: relative;
+max-width: 505.33px;
+width: 100%;
+padding: 80px 50px 50px 50px;
+gap: 20px;
+}
+
+.vertical .titleandimage
+{
+display: flex;
+flex-direction: column;
+}
+
+.vertical .titleandimage h3
+{
+font-size: 28px;
+}
+
+.vertical .titleandimage .image-vertical
+{
+border: 2px solid black;
+border-radius: 12px;
+background-color: #FFDECC;
+position: absolute;
+top: -35px;
+left: 30px;
+padding: 20px;
+}
+.vertical .titleandimage .image-vertical img
+{
+ max-width: 34px;
+ max-height: 34px;
+}
+
+
+
+@media screen and (max-width:1440px)
+{
+  .card-item
+  {
+   box-shadow: 4px 4px 0 2px #1E1E1E;
+   border-radius: 10px;
+  }  
+  .isside
+  {
+    padding-top: 80px;
+    gap:40px ;
+  }
+  .horizontal
+  {
+    padding: 50px;
+    gap: 50px;
+  }
+  .horizontal .titleandimage h3
+  {
+    font-size: 38px;
+
+  }
+  .horizontal p , .vertical p
+  {
+    font-size: 16px;
+  }
+
+  .istop
+  {
+    padding-top: 80px;
+    gap: 68px 40px;
+  }
+  .vertical
+  {
+    padding: 60px 40px 40px 40px;
+    gap: 16px;
+  }
+  .vertical .titleandimage h3
+  {
+   font-size: 24px;
+  }
+  .vertical .titleandimage .image-vertical
+  {
+    padding: 16px;
+    left: 24px;
+    top: -38px;
+}
+  .vertical .titleandimage .image-vertical img
+  {
+  max-width: 24px;
+  max-height: 24px;
+
+  }
+}
+@media screen and (max-width:390px)
+ {
+ .card-item
+  {
+   box-shadow: 4px 4px 0 1px #1E1E1E;
+   border-radius: 10px;
+  } 
+  .isside
+  {
+    flex-direction: column;
+    gap: 30px;
+  }
+  .horizontal
+  {
+    padding: 40px;
+    gap: 40px;
+    width: 100%;
+  }
+  .horizontal .titleandimage h3
+  {
+    font-size: 30px;
+  }
+  .horizontal p , .vertical p
+  {
+    font-size: 16px;
+  }
+  .istop
+  {
+   grid-template-columns: 1fr;
+  padding-top:50px;
+  gap: 68px 0 ;
+   justify-items: center;
+   width: 100%;
+
+  }
+  .vertical
+  {
+    padding: 50px 40px 30px 30px;
+    gap: 16px;
+    width: 100%;
+  }
+  .vertical .titleandimage .image-vertical
+  {
+    padding: 16px;
+    left: 24px;
+    top: -30px;
+  }
+  .vertical .titleandimage .image-vertical img
+  {
+  max-width: 24px;
+  max-height: 24px;
+
+  }
+  .vertical .titleandimage h3
+  {
+    font-size: 22px;
+  } 
+}
+
+
+
+

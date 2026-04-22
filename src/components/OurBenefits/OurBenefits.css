@@ -1,0 +1,18 @@
+.benefitSection{
+
+  padding:0px 162px 200px 162px;
+  
+}
+@media screen and (min-width:1440px) and (max-width:1919px) {
+
+  .benefitSection{
+  padding:0px 80px 150px 80px;
+  
+  }
+}
+@media screen and (min-width:390px)  and (max-width:1439px) {
+
+  .benefitSection{
+  padding:0px 16px 80px 16px;
+  }
+}

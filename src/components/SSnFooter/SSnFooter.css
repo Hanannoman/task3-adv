@@ -1,0 +1,78 @@
+.linksSection
+{
+display: flex;
+gap: 30px;
+max-width: 995px;
+width: 100%;
+}
+
+.textList
+{
+display: flex;
+flex-direction: column;
+gap: 24px;
+}
+
+.textList ul
+{
+list-style-type: none;
+}
+
+ .sublink li:first-child
+ {
+ padding-top: 0;
+}
+
+.sublink li{
+    padding: 14px 0;
+    font-family: 'Outfit';
+    font-size: 20px;
+    font-weight: 500;
+}
+.textList h4{
+    font-family: 'Outfit';
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 150%;
+}
+@media screen and (max-width:1440px)
+{
+    .linksSection
+    {
+      gap: 20px;
+    }
+    .textList
+    {
+        gap: 20px;
+    }
+    .sublink li
+    {
+        font-size: 16px;
+    }
+    .textList h4
+    {
+        font-size: 16px;
+    }
+}
+
+@media screen and (max-width:390px)
+{
+   .linksSection
+   {
+    display: grid;
+grid-template-columns: repeat(2,1fr);
+
+   } 
+   .textList
+   {
+    gap: 20px;
+   }
+   .sublink li
+   {
+    font-size: 16px;
+   }
+   .textList h4
+   {
+    font-size: 16px;
+   }
+}

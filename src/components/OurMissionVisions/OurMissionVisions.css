@@ -1,0 +1,19 @@
+.section-mission
+{
+padding: 0 162px 200px 162px ;
+}
+
+@media screen and (max-width:1440px) {
+.section-mission
+{
+padding: 0 80px 154px 80px ;
+}    
+}
+@media screen and (max-width:390px)
+{
+ .section-mission
+{
+padding: 0 16px 80px 16px ;
+}
+   
+}

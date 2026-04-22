@@ -1,0 +1,84 @@
+.cardHero
+{
+display: flex;
+border: 2px solid #262626;
+justify-content: space-between;
+border-radius: 12px;
+background-color: #FFEFE5;
+align-items: center;
+box-shadow: 8px 8px 0 1px #FFBE99;
+max-width: 765px;
+width: 100%;
+padding: 24px 50px;
+margin-bottom: 100px;  
+}
+
+.paragraphTitle h3
+{
+font-weight: 800;
+font-size: 44px;
+line-height: 150%;
+font-family: 'Outfit';
+}
+
+.paragraphTitle p
+{
+font-family: 'Outfit';
+}
+
+@media screen and (min-width:1440px) and (max-width:1919px)
+{
+.cardHero
+{
+padding: 20px 40px;
+}   
+
+ .paragraphTitle h3
+ {
+font-size: 34px;
+ }
+ .paragraphTitle p
+ {
+font-size: 16px;
+ }
+}
+
+@media screen and (min-width:390px)  and (max-width:1439px) 
+ {
+.cardHero 
+{
+flex-direction: column; 
+gap: 20px;
+padding: 40px 40px 20px 40px;
+margin-bottom: 50px;
+text-align: center;
+max-width: 90%;
+margin-left: auto;
+margin-right: auto;
+}
+
+.paragraphTitle
+{
+border-bottom: 1px solid #262626;
+padding-bottom: 10px;
+width: 100%;
+}
+
+.paragraphTitle:last-child 
+{
+border-bottom: none; 
+}
+
+.paragraphTitle h3
+{
+font-size: 28px; 
+line-height: 120%;
+}
+
+.paragraphTitle p
+{
+font-size: 14px;
+}
+}
+
+

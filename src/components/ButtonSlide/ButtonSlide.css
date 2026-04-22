@@ -1,0 +1,38 @@
+.button-slide
+{
+display: flex;
+gap: 20px;
+}
+
+.button-slide button
+{
+border: 2px solid #262626;
+border-radius: 8px;
+padding: 14px;
+background-color: #FFFFFF;
+}
+
+@media screen and (max-width:1440px)
+{
+  .button-slide
+{
+gap: 16px;
+} 
+.button-slide button 
+{
+padding: 12px;
+border-radius: 6px;
+}
+}
+@media screen and (max-width:390px)
+{
+  .button-slide
+  {
+    gap: 16px;
+  }
+  .button-slide button 
+  {
+    padding: 12px;
+    border-radius: 6px;
+  }
+}

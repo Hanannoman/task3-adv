@@ -1,0 +1,140 @@
+.heroShared
+{
+padding: 0 50px 200px 50px;
+}
+
+.Hero
+{
+display: flex;
+max-width: 1820px;
+background-color: #FFFFFF;
+border: 2px solid #262626;
+box-shadow: 8px 8px 0 1px #1E1E1E;
+border-radius: 12px;
+padding: 150px 120px;
+gap: 50px;
+position: relative;
+}
+
+.imageHero
+{
+ max-width:200px;
+ position: absolute;
+ top: 0;
+ left: 0;
+}
+
+.btnTitle
+{
+max-width: 765px;
+display: flex;
+flex-direction: column;
+gap: 14px;
+flex: 1;
+}
+
+.btnTitle button
+{
+max-width: 117px;
+background-color: #FFFFFF;
+border: 2px solid #333333;
+border-radius: 8px;
+padding: 10px 20px;
+}
+
+.btnTitle h1
+{
+font-size: 48px;
+font-weight: 700;
+font-family: 'Raleway';
+line-height: 130%;
+}
+
+.Hero p
+{
+max-width: 765px;
+flex: 1;
+font-size: 20px;
+font-weight: 500;
+font-family: 'Outfit';
+line-height: 150%;
+}
+
+@media screen and (max-width:1440px)
+ {
+    .heroShared
+      { 
+        padding: 0 80px 150px 80px;
+       }
+
+       .Hero
+       {
+        padding: 100px 80px;
+        border-radius: 10px;
+       }
+
+       .btnTitle
+       {
+        gap: 10px;
+       }
+
+       .btnTitle button
+       {
+         padding: 8px 16px;
+         border-radius: 6px;
+       }
+
+       .btnTitle h1
+       {
+        font-size: 38px;
+       }
+
+       .imageHero
+       {
+        max-width: 137px;
+       }
+       
+       .Hero p
+       {
+        font-size: 16px;
+       }
+}
+
+@media screen and (max-width:390px)
+ {
+  .heroShared
+  {
+    padding: 0 16px 80px 16px;
+  }
+  .Hero
+  {
+    box-shadow: 6px 6px 0 1px #1E1E1E;
+    padding: 50px 30px;
+    flex-direction: column;
+  }
+  .imageHero
+  {
+    max-width: 100px;
+  }
+  .btnTitle
+  {
+    gap: 10px;
+    align-items: center;
+  }
+  .btnTitle button
+  {
+    padding: 8px 16px;
+     border-radius: 6px;
+
+  }
+  .btnTitle h1
+  {
+    font-size: 28px;
+    text-align: center;
+  }
+  .Hero p 
+  {
+    text-align: center;
+  }
+
+}
